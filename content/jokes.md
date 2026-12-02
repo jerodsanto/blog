@@ -8,6 +8,12 @@ Here's a collection of jokes I've written. Please enjoy. Crack a smile, maybe. R
 
 ---
 
+My daughter was shocked to learn the male anatomy was so unlike her own
+
+{{< reveal "Yup..." >}}
+There's a vas deferens
+{{< /reveal >}}
+
 Something about this IKEA cabinet rubs me the wrong way
 
 {{< reveal "I guess" >}}
